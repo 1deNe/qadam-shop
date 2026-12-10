@@ -49,7 +49,9 @@ DATABASES = {"default": {
     "OPTIONS": {"options": "-c statement_timeout=15000 -c lock_timeout=10000", "connect_timeout":5},
     "TEST": {"NAME": os.environ.get("DB_TEST_NAME", "test_lab12_qadam")},
 }}
-database_url = os.environ.get("DATABASE_URL", "").strip()
+database_url = os.environ.get("DATABASE_URL", "").strip().strip("'\"").strip()
+if not database_url and not DEBUG:
+    raise ImproperlyConfigured("DATABASE_URL is not set. Add the Neon URL in Render -> Environment.")
 if database_url:
     if not database_url.startswith(("postgres://", "postgresql://")):
         raise ImproperlyConfigured("DATABASE_URL must be a PostgreSQL URL.")
