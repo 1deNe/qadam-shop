@@ -1,0 +1,19 @@
+{% extends 'store/base.html' %}
+{% block title %}Семантикалық іздеу — Qadam{% endblock %}
+{% block content %}
+<div class="container page">
+<span class="eyebrow">QADAM / ІЗДЕУ</span><h1>Мағынасы бойынша іздеу</h1>
+<p>Кілт сөз, толық мәтін, вектор және гибрид нәтижелерін салыстырыңыз.</p>
+<form method="get" class="panel"><label for="semantic-query">Не іздейсіз?</label>
+<input id="semantic-query" type="search" name="q" maxlength="500" value="{{ q }}" required>
+<button class="btn" type="submit">Іздеу</button> <a href="{% url 'ask' %}">Дүкен туралы сұрақ қою →</a></form>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px">
+{% for column in columns %}<section class="panel"><h2>{{ column.name }}</h2>
+{% if column.error %}<p role="alert">{{ column.error }}</p>{% else %}
+<p>{{ column.ms|floatformat:1 }} мс</p><ol>
+{% for product in column.products %}<li style="margin-bottom:20px"><a href="{% url 'product' product.pk %}">{{ product.name }}</a><br>
+{{ product.price }} ₸{% if product.dist != None %}<br>Қашықтық: {{ product.dist|floatformat:4 }}{% endif %}
+{% if product.rrf %}<br>RRF: {{ product.rrf|floatformat:5 }}{% endif %}</li>{% empty %}<li>Нәтиже табылмады.</li>{% endfor %}</ol>
+{% endif %}</section>{% endfor %}</div></div>
+{% endblock %}

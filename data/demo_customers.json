@@ -1,0 +1,1002 @@
+[
+  {
+    "username": "әлихан.сәрсенов",
+    "first_name": "Әлихан",
+    "last_name": "Сәрсенов",
+    "email": "demo-001@example.com",
+    "city": "Алматы",
+    "phone": "+7 000 310 17 21",
+    "address": "Абай көшесі, 7-үй, 1-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "айдана.мұратова",
+    "first_name": "Айдана",
+    "last_name": "Мұратова",
+    "email": "demo-002@example.com",
+    "city": "Астана",
+    "phone": "+7 000 311 18 22",
+    "address": "Сарыарқа көшесі, 20-үй, 8-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрсұлтан.әбдірахманов",
+    "first_name": "Нұрсұлтан",
+    "last_name": "Әбдірахманов",
+    "email": "demo-003@example.com",
+    "city": "Қызылорда",
+    "phone": "+7 000 312 19 23",
+    "address": "Достық көшесі, 33-үй, 15-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "аружан.сейітова",
+    "first_name": "Аружан",
+    "last_name": "Сейітова",
+    "email": "demo-004@example.com",
+    "city": "Шымкент",
+    "phone": "+7 000 313 20 24",
+    "address": "Бәйтерек көшесі, 46-үй, 22-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "данияр.омаров",
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "demo-005@example.com",
+    "city": "Қарағанды",
+    "phone": "+7 000 314 21 25",
+    "address": "Жібек жолы көшесі, 59-үй, 29-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "мадина.төлегенова",
+    "first_name": "Мадина",
+    "last_name": "Төлегенова",
+    "email": "demo-006@example.com",
+    "city": "Ақтөбе",
+    "phone": "+7 000 315 22 26",
+    "address": "Самал көшесі, 72-үй, 36-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ерасыл.қасымов",
+    "first_name": "Ерасыл",
+    "last_name": "Қасымов",
+    "email": "demo-007@example.com",
+    "city": "Атырау",
+    "phone": "+7 000 316 23 27",
+    "address": "Тұран көшесі, 85-үй, 43-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "әсел.бекенова",
+    "first_name": "Әсел",
+    "last_name": "Бекенова",
+    "email": "demo-008@example.com",
+    "city": "Ақтау",
+    "phone": "+7 000 317 24 28",
+    "address": "Арман көшесі, 98-үй, 50-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "санжар.иманов",
+    "first_name": "Санжар",
+    "last_name": "Иманов",
+    "email": "demo-009@example.com",
+    "city": "Тараз",
+    "phone": "+7 000 318 25 29",
+    "address": "Көктем көшесі, 111-үй, 57-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "динара.жұмабекова",
+    "first_name": "Динара",
+    "last_name": "Жұмабекова",
+    "email": "demo-010@example.com",
+    "city": "Түркістан",
+    "phone": "+7 000 319 26 30",
+    "address": "Бірлік көшесі, 124-үй, 64-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "мирас.әлімбеков",
+    "first_name": "Мирас",
+    "last_name": "Әлімбеков",
+    "email": "demo-011@example.com",
+    "city": "Павлодар",
+    "phone": "+7 000 320 27 31",
+    "address": "Сарыарқа көшесі, 137-үй, 71-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ақбота.сағындықова",
+    "first_name": "Ақбота",
+    "last_name": "Сағындықова",
+    "email": "demo-012@example.com",
+    "city": "Өскемен",
+    "phone": "+7 000 321 28 32",
+    "address": "Достық көшесі, 150-үй, 78-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "бекзат.нұртаев",
+    "first_name": "Бекзат",
+    "last_name": "Нұртаев",
+    "email": "demo-013@example.com",
+    "city": "Семей",
+    "phone": "+7 000 322 29 33",
+    "address": "Бәйтерек көшесі, 14-үй, 85-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жансая.ермекова",
+    "first_name": "Жансая",
+    "last_name": "Ермекова",
+    "email": "demo-014@example.com",
+    "city": "Қостанай",
+    "phone": "+7 000 323 30 34",
+    "address": "Жібек жолы көшесі, 27-үй, 92-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "тимур.оспанов",
+    "first_name": "Тимур",
+    "last_name": "Оспанов",
+    "email": "demo-015@example.com",
+    "city": "Орал",
+    "phone": "+7 000 324 31 35",
+    "address": "Самал көшесі, 40-үй, 3-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "мөлдір.қалиева",
+    "first_name": "Мөлдір",
+    "last_name": "Қалиева",
+    "email": "demo-016@example.com",
+    "city": "Петропавл",
+    "phone": "+7 000 325 32 36",
+    "address": "Тұран көшесі, 53-үй, 10-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "арман.сүлейменов",
+    "first_name": "Арман",
+    "last_name": "Сүлейменов",
+    "email": "demo-017@example.com",
+    "city": "Көкшетау",
+    "phone": "+7 000 326 33 37",
+    "address": "Арман көшесі, 66-үй, 17-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "назерке.досанова",
+    "first_name": "Назерке",
+    "last_name": "Досанова",
+    "email": "demo-018@example.com",
+    "city": "Талдықорған",
+    "phone": "+7 000 327 34 38",
+    "address": "Көктем көшесі, 79-үй, 24-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "әділет.тұрсынов",
+    "first_name": "Әділет",
+    "last_name": "Тұрсынов",
+    "email": "demo-019@example.com",
+    "city": "Жезқазған",
+    "phone": "+7 000 328 35 39",
+    "address": "Бірлік көшесі, 92-үй, 31-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "айсұлу.рахимова",
+    "first_name": "Айсұлу",
+    "last_name": "Рахимова",
+    "email": "demo-020@example.com",
+    "city": "Қонаев",
+    "phone": "+7 000 329 36 40",
+    "address": "Абай көшесі, 105-үй, 38-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "руслан.маханов",
+    "first_name": "Руслан",
+    "last_name": "Маханов",
+    "email": "demo-021@example.com",
+    "city": "Алматы",
+    "phone": "+7 000 330 37 41",
+    "address": "Достық көшесі, 118-үй, 45-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "гүлназ.есенова",
+    "first_name": "Гүлназ",
+    "last_name": "Есенова",
+    "email": "demo-022@example.com",
+    "city": "Астана",
+    "phone": "+7 000 331 38 42",
+    "address": "Бәйтерек көшесі, 131-үй, 52-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "дамир.қожахметов",
+    "first_name": "Дамир",
+    "last_name": "Қожахметов",
+    "email": "demo-023@example.com",
+    "city": "Қызылорда",
+    "phone": "+7 000 332 39 43",
+    "address": "Жібек жолы көшесі, 144-үй, 59-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "іңкәр.баймұратова",
+    "first_name": "Іңкәр",
+    "last_name": "Баймұратова",
+    "email": "demo-024@example.com",
+    "city": "Шымкент",
+    "phone": "+7 000 333 40 44",
+    "address": "Самал көшесі, 8-үй, 66-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "азамат.кенжебеков",
+    "first_name": "Азамат",
+    "last_name": "Кенжебеков",
+    "email": "demo-025@example.com",
+    "city": "Қарағанды",
+    "phone": "+7 000 334 41 45",
+    "address": "Тұран көшесі, 21-үй, 73-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "аяулым.нұрланова",
+    "first_name": "Аяулым",
+    "last_name": "Нұрланова",
+    "email": "demo-026@example.com",
+    "city": "Ақтөбе",
+    "phone": "+7 000 335 42 46",
+    "address": "Арман көшесі, 34-үй, 80-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрдәулет.мүсірепов",
+    "first_name": "Нұрдәулет",
+    "last_name": "Мүсірепов",
+    "email": "demo-027@example.com",
+    "city": "Атырау",
+    "phone": "+7 000 336 43 47",
+    "address": "Көктем көшесі, 47-үй, 87-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "альбина.серікбаева",
+    "first_name": "Альбина",
+    "last_name": "Серікбаева",
+    "email": "demo-028@example.com",
+    "city": "Ақтау",
+    "phone": "+7 000 337 44 48",
+    "address": "Бірлік көшесі, 60-үй, 94-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "еркебұлан.жақсылықов",
+    "first_name": "Еркебұлан",
+    "last_name": "Жақсылықов",
+    "email": "demo-029@example.com",
+    "city": "Тараз",
+    "phone": "+7 000 338 45 49",
+    "address": "Абай көшесі, 73-үй, 5-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "перизат.тілеубергенова",
+    "first_name": "Перизат",
+    "last_name": "Тілеубергенова",
+    "email": "demo-030@example.com",
+    "city": "Түркістан",
+    "phone": "+7 000 339 46 50",
+    "address": "Сарыарқа көшесі, 86-үй, 12-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "бауыржан.сапаров",
+    "first_name": "Бауыржан",
+    "last_name": "Сапаров",
+    "email": "demo-031@example.com",
+    "city": "Павлодар",
+    "phone": "+7 000 340 47 51",
+    "address": "Бәйтерек көшесі, 99-үй, 19-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "салтанат.әбілова",
+    "first_name": "Салтанат",
+    "last_name": "Әбілова",
+    "email": "demo-032@example.com",
+    "city": "Өскемен",
+    "phone": "+7 000 341 48 52",
+    "address": "Жібек жолы көшесі, 112-үй, 26-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ислам.тоқтаров",
+    "first_name": "Ислам",
+    "last_name": "Тоқтаров",
+    "email": "demo-033@example.com",
+    "city": "Семей",
+    "phone": "+7 000 342 49 53",
+    "address": "Самал көшесі, 125-үй, 33-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "кәмшат.мырзахметова",
+    "first_name": "Кәмшат",
+    "last_name": "Мырзахметова",
+    "email": "demo-034@example.com",
+    "city": "Қостанай",
+    "phone": "+7 000 343 50 54",
+    "address": "Тұран көшесі, 138-үй, 40-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "рамазан.қуанышев",
+    "first_name": "Рамазан",
+    "last_name": "Қуанышев",
+    "email": "demo-035@example.com",
+    "city": "Орал",
+    "phone": "+7 000 344 51 55",
+    "address": "Арман көшесі, 151-үй, 47-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жанар.шәріпова",
+    "first_name": "Жанар",
+    "last_name": "Шәріпова",
+    "email": "demo-036@example.com",
+    "city": "Петропавл",
+    "phone": "+7 000 345 52 56",
+    "address": "Көктем көшесі, 15-үй, 54-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "олжас.болатов",
+    "first_name": "Олжас",
+    "last_name": "Болатов",
+    "email": "demo-037@example.com",
+    "city": "Көкшетау",
+    "phone": "+7 000 346 53 57",
+    "address": "Бірлік көшесі, 28-үй, 61-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "дильназ.амангелдіева",
+    "first_name": "Дильназ",
+    "last_name": "Амангелдіева",
+    "email": "demo-038@example.com",
+    "city": "Талдықорған",
+    "phone": "+7 000 347 54 58",
+    "address": "Абай көшесі, 41-үй, 68-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "мақсат.жүнісов",
+    "first_name": "Мақсат",
+    "last_name": "Жүнісов",
+    "email": "demo-039@example.com",
+    "city": "Жезқазған",
+    "phone": "+7 000 348 55 59",
+    "address": "Сарыарқа көшесі, 54-үй, 75-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "фариза.байсейітова",
+    "first_name": "Фариза",
+    "last_name": "Байсейітова",
+    "email": "demo-040@example.com",
+    "city": "Қонаев",
+    "phone": "+7 000 349 56 60",
+    "address": "Достық көшесі, 67-үй, 82-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "али.медеуов",
+    "first_name": "Али",
+    "last_name": "Медеуов",
+    "email": "demo-041@example.com",
+    "city": "Алматы",
+    "phone": "+7 000 350 57 61",
+    "address": "Жібек жолы көшесі, 80-үй, 89-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "гүлмира.ысқақова",
+    "first_name": "Гүлмира",
+    "last_name": "Ысқақова",
+    "email": "demo-042@example.com",
+    "city": "Астана",
+    "phone": "+7 000 351 58 62",
+    "address": "Самал көшесі, 93-үй, 96-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ернар.тәжібаев",
+    "first_name": "Ернар",
+    "last_name": "Тәжібаев",
+    "email": "demo-043@example.com",
+    "city": "Қызылорда",
+    "phone": "+7 000 352 59 63",
+    "address": "Тұран көшесі, 106-үй, 7-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "айнұр.құрманова",
+    "first_name": "Айнұр",
+    "last_name": "Құрманова",
+    "email": "demo-044@example.com",
+    "city": "Шымкент",
+    "phone": "+7 000 353 60 64",
+    "address": "Арман көшесі, 119-үй, 14-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "самат.дәулетов",
+    "first_name": "Самат",
+    "last_name": "Дәулетов",
+    "email": "demo-045@example.com",
+    "city": "Қарағанды",
+    "phone": "+7 000 354 61 65",
+    "address": "Көктем көшесі, 132-үй, 21-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұргүл.төлебаева",
+    "first_name": "Нұргүл",
+    "last_name": "Төлебаева",
+    "email": "demo-046@example.com",
+    "city": "Ақтөбе",
+    "phone": "+7 000 355 62 66",
+    "address": "Бірлік көшесі, 145-үй, 28-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "диас.асқаров",
+    "first_name": "Диас",
+    "last_name": "Асқаров",
+    "email": "demo-047@example.com",
+    "city": "Атырау",
+    "phone": "+7 000 356 63 67",
+    "address": "Абай көшесі, 9-үй, 35-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жұлдыз.рысбекова",
+    "first_name": "Жұлдыз",
+    "last_name": "Рысбекова",
+    "email": "demo-048@example.com",
+    "city": "Ақтау",
+    "phone": "+7 000 357 64 68",
+    "address": "Сарыарқа көшесі, 22-үй, 42-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "рауан.талғатұлы",
+    "first_name": "Рауан",
+    "last_name": "Талғатұлы",
+    "email": "demo-049@example.com",
+    "city": "Тараз",
+    "phone": "+7 000 358 65 69",
+    "address": "Достық көшесі, 35-үй, 49-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "зарина.елеусізова",
+    "first_name": "Зарина",
+    "last_name": "Елеусізова",
+    "email": "demo-050@example.com",
+    "city": "Түркістан",
+    "phone": "+7 000 359 66 70",
+    "address": "Бәйтерек көшесі, 48-үй, 56-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "бекарыс.смағұлов",
+    "first_name": "Бекарыс",
+    "last_name": "Смағұлов",
+    "email": "demo-051@example.com",
+    "city": "Павлодар",
+    "phone": "+7 000 360 67 71",
+    "address": "Самал көшесі, 61-үй, 63-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ақерке.тоқсанбаева",
+    "first_name": "Ақерке",
+    "last_name": "Тоқсанбаева",
+    "email": "demo-052@example.com",
+    "city": "Өскемен",
+    "phone": "+7 000 361 68 72",
+    "address": "Тұран көшесі, 74-үй, 70-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "серік.қабдолов",
+    "first_name": "Серік",
+    "last_name": "Қабдолов",
+    "email": "demo-053@example.com",
+    "city": "Семей",
+    "phone": "+7 000 362 69 73",
+    "address": "Арман көшесі, 87-үй, 77-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ләззат.сұлтанова",
+    "first_name": "Ләззат",
+    "last_name": "Сұлтанова",
+    "email": "demo-054@example.com",
+    "city": "Қостанай",
+    "phone": "+7 000 363 70 74",
+    "address": "Көктем көшесі, 100-үй, 84-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрбек.жолдасов",
+    "first_name": "Нұрбек",
+    "last_name": "Жолдасов",
+    "email": "demo-055@example.com",
+    "city": "Орал",
+    "phone": "+7 000 364 71 75",
+    "address": "Бірлік көшесі, 113-үй, 91-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "алуа.есқалиева",
+    "first_name": "Алуа",
+    "last_name": "Есқалиева",
+    "email": "demo-056@example.com",
+    "city": "Петропавл",
+    "phone": "+7 000 365 72 76",
+    "address": "Абай көшесі, 126-үй, 2-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ербол.шыңғысов",
+    "first_name": "Ербол",
+    "last_name": "Шыңғысов",
+    "email": "demo-057@example.com",
+    "city": "Көкшетау",
+    "phone": "+7 000 366 73 77",
+    "address": "Сарыарқа көшесі, 139-үй, 9-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "кәусар.бекболатова",
+    "first_name": "Кәусар",
+    "last_name": "Бекболатова",
+    "email": "demo-058@example.com",
+    "city": "Талдықорған",
+    "phone": "+7 000 367 74 78",
+    "address": "Достық көшесі, 152-үй, 16-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "қайрат.мақсұтов",
+    "first_name": "Қайрат",
+    "last_name": "Мақсұтов",
+    "email": "demo-059@example.com",
+    "city": "Жезқазған",
+    "phone": "+7 000 368 75 79",
+    "address": "Бәйтерек көшесі, 16-үй, 23-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "сәуле.оразова",
+    "first_name": "Сәуле",
+    "last_name": "Оразова",
+    "email": "demo-060@example.com",
+    "city": "Қонаев",
+    "phone": "+7 000 369 76 80",
+    "address": "Жібек жолы көшесі, 29-үй, 30-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "асылхан.қайырбеков",
+    "first_name": "Асылхан",
+    "last_name": "Қайырбеков",
+    "email": "demo-061@example.com",
+    "city": "Алматы",
+    "phone": "+7 000 370 77 81",
+    "address": "Тұран көшесі, 42-үй, 37-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "шұғыла.әділбекова",
+    "first_name": "Шұғыла",
+    "last_name": "Әділбекова",
+    "email": "demo-062@example.com",
+    "city": "Астана",
+    "phone": "+7 000 371 78 82",
+    "address": "Арман көшесі, 55-үй, 44-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "аман.қанатұлы",
+    "first_name": "Аман",
+    "last_name": "Қанатұлы",
+    "email": "demo-063@example.com",
+    "city": "Қызылорда",
+    "phone": "+7 000 372 79 83",
+    "address": "Көктем көшесі, 68-үй, 51-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "гаухар.сәтбаева",
+    "first_name": "Гаухар",
+    "last_name": "Сәтбаева",
+    "email": "demo-064@example.com",
+    "city": "Шымкент",
+    "phone": "+7 000 373 80 84",
+    "address": "Бірлік көшесі, 81-үй, 58-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "мұрат.есімов",
+    "first_name": "Мұрат",
+    "last_name": "Есімов",
+    "email": "demo-065@example.com",
+    "city": "Қарағанды",
+    "phone": "+7 000 374 81 85",
+    "address": "Абай көшесі, 94-үй, 65-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "балнұр.құрмашева",
+    "first_name": "Балнұр",
+    "last_name": "Құрмашева",
+    "email": "demo-066@example.com",
+    "city": "Ақтөбе",
+    "phone": "+7 000 375 82 86",
+    "address": "Сарыарқа көшесі, 107-үй, 72-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "рүстем.наурызбаев",
+    "first_name": "Рүстем",
+    "last_name": "Наурызбаев",
+    "email": "demo-067@example.com",
+    "city": "Атырау",
+    "phone": "+7 000 376 83 87",
+    "address": "Достық көшесі, 120-үй, 79-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "толқын.мейрамова",
+    "first_name": "Толқын",
+    "last_name": "Мейрамова",
+    "email": "demo-068@example.com",
+    "city": "Ақтау",
+    "phone": "+7 000 377 84 21",
+    "address": "Бәйтерек көшесі, 133-үй, 86-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрасыл.рахметов",
+    "first_name": "Нұрасыл",
+    "last_name": "Рахметов",
+    "email": "demo-069@example.com",
+    "city": "Тараз",
+    "phone": "+7 000 378 85 22",
+    "address": "Жібек жолы көшесі, 146-үй, 93-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "меруерт.шәкірова",
+    "first_name": "Меруерт",
+    "last_name": "Шәкірова",
+    "email": "demo-070@example.com",
+    "city": "Түркістан",
+    "phone": "+7 000 379 86 23",
+    "address": "Самал көшесі, 10-үй, 4-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "сұлтан.тәшенов",
+    "first_name": "Сұлтан",
+    "last_name": "Тәшенов",
+    "email": "demo-071@example.com",
+    "city": "Павлодар",
+    "phone": "+7 000 380 87 24",
+    "address": "Арман көшесі, 23-үй, 11-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "әлия.әмірханова",
+    "first_name": "Әлия",
+    "last_name": "Әмірханова",
+    "email": "demo-072@example.com",
+    "city": "Өскемен",
+    "phone": "+7 000 381 88 25",
+    "address": "Көктем көшесі, 36-үй, 18-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ержан.сыздықов",
+    "first_name": "Ержан",
+    "last_name": "Сыздықов",
+    "email": "demo-073@example.com",
+    "city": "Семей",
+    "phone": "+7 000 382 89 26",
+    "address": "Бірлік көшесі, 49-үй, 25-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "райхан.байжанова",
+    "first_name": "Райхан",
+    "last_name": "Байжанова",
+    "email": "demo-074@example.com",
+    "city": "Қостанай",
+    "phone": "+7 000 383 17 27",
+    "address": "Абай көшесі, 62-үй, 32-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жандос.молдабеков",
+    "first_name": "Жандос",
+    "last_name": "Молдабеков",
+    "email": "demo-075@example.com",
+    "city": "Орал",
+    "phone": "+7 000 384 18 28",
+    "address": "Сарыарқа көшесі, 75-үй, 39-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "арайлым.сейдахметова",
+    "first_name": "Арайлым",
+    "last_name": "Сейдахметова",
+    "email": "demo-076@example.com",
+    "city": "Петропавл",
+    "phone": "+7 000 385 19 29",
+    "address": "Достық көшесі, 88-үй, 46-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "аслан.төребеков",
+    "first_name": "Аслан",
+    "last_name": "Төребеков",
+    "email": "demo-077@example.com",
+    "city": "Көкшетау",
+    "phone": "+7 000 386 20 30",
+    "address": "Бәйтерек көшесі, 101-үй, 53-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жібек.әлімжанова",
+    "first_name": "Жібек",
+    "last_name": "Әлімжанова",
+    "email": "demo-078@example.com",
+    "city": "Талдықорған",
+    "phone": "+7 000 387 21 31",
+    "address": "Жібек жолы көшесі, 114-үй, 60-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "қуаныш.қожанов",
+    "first_name": "Қуаныш",
+    "last_name": "Қожанов",
+    "email": "demo-079@example.com",
+    "city": "Жезқазған",
+    "phone": "+7 000 388 22 32",
+    "address": "Самал көшесі, 127-үй, 67-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ажар.жақыпова",
+    "first_name": "Ажар",
+    "last_name": "Жақыпова",
+    "email": "demo-080@example.com",
+    "city": "Қонаев",
+    "phone": "+7 000 389 23 33",
+    "address": "Тұран көшесі, 140-үй, 74-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "бекнұр.тұрғанбаев",
+    "first_name": "Бекнұр",
+    "last_name": "Тұрғанбаев",
+    "email": "demo-081@example.com",
+    "city": "Алматы",
+    "phone": "+7 000 390 24 34",
+    "address": "Көктем көшесі, 153-үй, 81-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрсұлу.мұхтарова",
+    "first_name": "Нұрсұлу",
+    "last_name": "Мұхтарова",
+    "email": "demo-082@example.com",
+    "city": "Астана",
+    "phone": "+7 000 391 25 35",
+    "address": "Бірлік көшесі, 17-үй, 88-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "шыңғыс.ерғалиев",
+    "first_name": "Шыңғыс",
+    "last_name": "Ерғалиев",
+    "email": "demo-083@example.com",
+    "city": "Қызылорда",
+    "phone": "+7 000 392 26 36",
+    "address": "Абай көшесі, 30-үй, 95-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "дариға.есболатова",
+    "first_name": "Дариға",
+    "last_name": "Есболатова",
+    "email": "demo-084@example.com",
+    "city": "Шымкент",
+    "phone": "+7 000 393 27 37",
+    "address": "Сарыарқа көшесі, 43-үй, 6-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "әмір.байқадамов",
+    "first_name": "Әмір",
+    "last_name": "Байқадамов",
+    "email": "demo-085@example.com",
+    "city": "Қарағанды",
+    "phone": "+7 000 394 28 38",
+    "address": "Достық көшесі, 56-үй, 13-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "айсана.жұмағұлова",
+    "first_name": "Айсана",
+    "last_name": "Жұмағұлова",
+    "email": "demo-086@example.com",
+    "city": "Ақтөбе",
+    "phone": "+7 000 395 29 39",
+    "address": "Бәйтерек көшесі, 69-үй, 20-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "талғат.ақжолов",
+    "first_name": "Талғат",
+    "last_name": "Ақжолов",
+    "email": "demo-087@example.com",
+    "city": "Атырау",
+    "phone": "+7 000 396 30 40",
+    "address": "Жібек жолы көшесі, 82-үй, 27-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "маржан.орынбасарова",
+    "first_name": "Маржан",
+    "last_name": "Орынбасарова",
+    "email": "demo-088@example.com",
+    "city": "Ақтау",
+    "phone": "+7 000 397 31 41",
+    "address": "Самал көшесі, 95-үй, 34-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "елдос.сейілов",
+    "first_name": "Елдос",
+    "last_name": "Сейілов",
+    "email": "demo-089@example.com",
+    "city": "Тараз",
+    "phone": "+7 000 398 32 42",
+    "address": "Тұран көшесі, 108-үй, 41-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "асылым.дүйсенова",
+    "first_name": "Асылым",
+    "last_name": "Дүйсенова",
+    "email": "demo-090@example.com",
+    "city": "Түркістан",
+    "phone": "+7 000 399 33 43",
+    "address": "Арман көшесі, 121-үй, 48-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "нұрлан.қалдаров",
+    "first_name": "Нұрлан",
+    "last_name": "Қалдаров",
+    "email": "demo-091@example.com",
+    "city": "Павлодар",
+    "phone": "+7 000 400 34 44",
+    "address": "Бірлік көшесі, 134-үй, 55-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "назым.әбділдаева",
+    "first_name": "Назым",
+    "last_name": "Әбділдаева",
+    "email": "demo-092@example.com",
+    "city": "Өскемен",
+    "phone": "+7 000 401 35 45",
+    "address": "Абай көшесі, 147-үй, 62-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "бекжан.ниязов",
+    "first_name": "Бекжан",
+    "last_name": "Ниязов",
+    "email": "demo-093@example.com",
+    "city": "Семей",
+    "phone": "+7 000 402 36 46",
+    "address": "Сарыарқа көшесі, 11-үй, 69-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "сымбат.тоқмұхамедова",
+    "first_name": "Сымбат",
+    "last_name": "Тоқмұхамедова",
+    "email": "demo-094@example.com",
+    "city": "Қостанай",
+    "phone": "+7 000 403 37 47",
+    "address": "Достық көшесі, 24-үй, 76-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ерсұлтан.мырзабеков",
+    "first_name": "Ерсұлтан",
+    "last_name": "Мырзабеков",
+    "email": "demo-095@example.com",
+    "city": "Орал",
+    "phone": "+7 000 404 38 48",
+    "address": "Бәйтерек көшесі, 37-үй, 83-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "гүлсім.бекмұратова",
+    "first_name": "Гүлсім",
+    "last_name": "Бекмұратова",
+    "email": "demo-096@example.com",
+    "city": "Петропавл",
+    "phone": "+7 000 405 39 49",
+    "address": "Жібек жолы көшесі, 50-үй, 90-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "ринат.шаяхметов",
+    "first_name": "Ринат",
+    "last_name": "Шаяхметов",
+    "email": "demo-097@example.com",
+    "city": "Көкшетау",
+    "phone": "+7 000 406 40 50",
+    "address": "Самал көшесі, 63-үй, 1-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "әсем.тілеуқабылова",
+    "first_name": "Әсем",
+    "last_name": "Тілеуқабылова",
+    "email": "demo-098@example.com",
+    "city": "Талдықорған",
+    "phone": "+7 000 407 41 51",
+    "address": "Тұран көшесі, 76-үй, 8-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "алдияр.қожабеков",
+    "first_name": "Алдияр",
+    "last_name": "Қожабеков",
+    "email": "demo-099@example.com",
+    "city": "Жезқазған",
+    "phone": "+7 000 408 42 52",
+    "address": "Арман көшесі, 89-үй, 15-пәтер",
+    "balance": "0.00"
+  },
+  {
+    "username": "жанель.кәрімова",
+    "first_name": "Жанель",
+    "last_name": "Кәрімова",
+    "email": "demo-100@example.com",
+    "city": "Қонаев",
+    "phone": "+7 000 409 43 53",
+    "address": "Көктем көшесі, 102-үй, 22-пәтер",
+    "balance": "0.00"
+  }
+]

@@ -1,0 +1,10 @@
+Django==5.2.18
+psycopg[binary]==3.3.6
+openai==3.55.1
+httpx==0.28.1
+redis==6.4.0
+python-dotenv==1.2.4
+sqlglot==30.33.0
+pgvector==0.5.1
+djangorestframework==3.18.3
+sentence-transformers==6.3.0

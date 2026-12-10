@@ -1,0 +1,12 @@
+{% extends 'store/base.html' %}
+{% block title %}Дүкен көмекшісі — Qadam{% endblock %}
+{% block content %}<div class="container page narrow">
+<span class="eyebrow">QADAM / КӨМЕКШІ</span><h1>Дүкен туралы сұраңыз</h1>
+<p>Жауап дүкеннің ақпараттық мақалаларына сүйенеді. Жеке мәліметтерді енгізбеңіз.</p>
+<form method="post" class="panel">{% csrf_token %}{{ form.as_p }}<button type="submit" class="btn">Сұрақ қою</button></form>
+<p><a href="{% url 'semantic_search' %}">Тауарларды мағынасы бойынша іздеу →</a></p>
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+{% if result %}<section class="panel"><h2>Жауап</h2><p>{{ result.answer|linebreaksbr }}</p>
+{% if not result.grounded %}<p role="alert">Ескерту: жауаптың дереккөз сілтемелері тексеруден өтпеді.</p>{% endif %}
+<h3>Дереккөздер</h3>{% for source in result.sources %}<article><h4>[{{ source.number }}] {{ source.title }} {% if source.cited %}✓{% endif %}</h4><p>{{ source.text }}</p><small>Қашықтық: {{ source.dist|floatformat:4 }}</small></article>{% empty %}<p>Сәйкес ақпарат табылмады.</p>{% endfor %}
+<p><small>Сілтеме тексеруі жауаптағы барлық фактінің дұрыстығына кепілдік бермейді.</small></p></section>{% endif %}</div>{% endblock %}

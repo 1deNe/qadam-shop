@@ -1,0 +1,19 @@
+{% extends 'store/base.html' %}
+{% block title %}ЖИ есептері · Qadam{% endblock %}
+{% block content %}
+<section class="container report-page">
+  <div class="report-heading"><div><p class="eyebrow">12-АПТА · ТАБИҒИ ТІЛДЕГІ ЕСЕП</p><h1>Сұрағыңызды жазыңыз.<br>Деректерден жауап алыңыз.</h1><p class="muted">Қазақша немесе орысша сұрақтан SQL және нәтиже кестесін алыңыз.</p></div><a href="{% url 'admin:reports_querylog_changelist' %}" class="btn secondary">Сұраныстар журналы ↗</a></div>
+  <div class="report-note">{% if source == 'live' %}<strong>Нақты дүкен деректері:</strong> {{ counts.customers }} клиент · {{ counts.products }} тауар · {{ counts.orders }} тапсырыс. Баланс пен тіркелу күні сайттың қазіргі базасынан оқылады. Қолжетімді ақша — дүкендегі оқу әмиянының ₸ балансы.{% else %}<strong>Бөлек оқу деректері:</strong> {{ counts.customers }} клиент · {{ counts.products }} тауар · {{ counts.orders }} тапсырыс. Негізгі дүкен тапсырыстары бұл есепке кірмейді.{% if dataset %}<br>Күнге қатысты сұрақтар {{ dataset.reference_date|date:'d.m.Y' }} күніне есептеледі.{% endif %}{% endif %}</div>
+  <form method="post" class="report-form">{% csrf_token %}
+    <label for="{{ form.source.id_for_label }}">{{ form.source.label }}</label>{{ form.source }}{{ form.source.errors }}
+    <label for="{{ form.question.id_for_label }}">{{ form.question.label }}</label>{{ form.question }}{{ form.question.errors }}
+    <div class="report-controls"><div><label for="{{ form.variant.id_for_label }}">{{ form.variant.label }}</label>{{ form.variant }}</div><button class="btn" type="submit">Есеп алу →</button></div>
+    <p class="muted small">Нәтиже ең көбі 100 жолдан тұрады. ЖИ сұранысы деректерді өзгерте алмайды.</p>
+  </form>
+  <div class="report-examples"><span>Сұрақ мысалдары:</span><button type="button" data-report-question="Клиенттер саны қанша?">Клиенттер саны</button><button type="button" data-report-question="Ең көп сатылған 5 тауар қайсы?">Үздік 5 тауар</button>{% if source == 'live' %}<button type="button" data-report-question="Соңғы 1 айда қанша клиент тіркелді?">Соңғы айда тіркелгендер</button><button type="button" data-report-question="Клиенттердің логинін және қолжетімді балансын көрсет.">Клиенттердің балансы</button>{% else %}<button type="button" data-report-question="Әр қаладағы орташа чек қанша?">Қала бойынша орташа чек</button>{% endif %}</div>
+  {% if error %}<div class="report-error" role="alert"><strong>Есеп орындалмады</strong><p>{{ error }}</p></div>{% endif %}
+  {% if sql %}<section class="report-result"><h2>Құрылған SQL</h2><pre><code>{{ sql }}</code></pre></section>{% endif %}
+  {% if executed %}<section class="report-result"><h2>Нәтиже <small>{{ rows|length }} жол</small></h2>{% if rows %}<div class="report-table"><table><thead><tr>{% for column in cols %}<th>{{ column }}</th>{% endfor %}</tr></thead><tbody>{% for row in rows %}<tr>{% for value in row %}<td>{{ value|default_if_none:'—' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>{% else %}<p class="muted">Деректер табылмады.</p>{% endif %}</section>{% endif %}
+  {% if recent %}<section class="report-history"><h2>Соңғы сұраныстарыңыз</h2>{% for entry in recent %}<div><span>{{ entry.question }}</span><small>{% if entry.source == 'live' %}Нақты дүкен{% else %}Оқу{% endif %} · {% if entry.error %}Қате{% else %}{{ entry.row_count }} жол{% endif %} · {{ entry.created_at|date:'d.m H:i' }}</small></div>{% endfor %}</section>{% endif %}
+</section>
+{% endblock %}

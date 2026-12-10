@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backups/
+tmp/
+*.log
+tools/ollama/
+staticfiles/
+tmp/
+output/
+results_lab*/
+*.dump

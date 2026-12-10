@@ -1,0 +1,9 @@
+{% extends 'store/base.html' %}{% load shop_tags %}
+{% block title %}Баланс толтыру — Qadam{% endblock %}
+{% block content %}<div class="container page"><div class="breadcrumbs"><a href="{% url 'dashboard' %}">Жеке кабинет</a><span>/</span>Баланс толтыру</div><div class="account-layout">
+{% include 'store/account_nav.html' %}<div class="account-content"><span class="eyebrow">ОҚУ БАЛАНСЫ</span><h1>Баланс толтыру</h1>
+<div class="balance-banner"><span>Қолжетімді баланс</span><strong>{{ wallet.balance|money }}</strong><small>Демонстрациялық қаражат</small></div>
+<form class="panel profile-form" method="post">{% csrf_token %}{{ form.token }}{{ form.non_field_errors }}
+<p>{{ form.amount.label_tag }}{{ form.amount }}{{ form.amount.errors }}</p>
+<p class="info-note">1 ₸-ден 1 000 000 ₸-ге дейін енгізіңіз. Бұл оқу балансы: банк картасы қажет емес, нақты ақша алынбайды.</p>
+<button type="submit" class="btn">Балансты толтыру →</button></form></div></div></div>{% endblock %}
